@@ -43,7 +43,7 @@ Scenes are built on eleven stages, from an open table to a robot cell or a data 
 
 ## Performance
 
-**rrender generates over 20,000 fully annotated images per hour on a single GPU, 5 times faster than a tuned BlenderProc and 12 times faster than its default settings.** It also traces samples 2.6 times faster than Blender Cycles with OptiX.
+**rrender generates over 20,000 fully annotated images per hour on a single GPU, 5 times faster than BlenderProc with GPU denoising and 12 times faster than its default settings.** At 1920×1080, it also traces samples 2.6 times faster than Blender Cycles with OptiX.
 
 | | rrender | Alternative | Speedup |
 |---|---|---|---|
