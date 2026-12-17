@@ -1,0 +1,10 @@
+[package]
+name = "rrender-industrial"
+description = "Procedural industrial parts for rrender: fasteners, bearings, gears, fittings, housings and more at standard sizes"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+rrender-model.workspace = true
+glam.workspace = true

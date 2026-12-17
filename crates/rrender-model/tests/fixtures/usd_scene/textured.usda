@@ -1,0 +1,50 @@
+#usda 1.0
+(
+    defaultPrim = "board"
+    metersPerUnit = 1
+    upAxis = "Y"
+)
+
+def Xform "board"
+{
+    def Mesh "quad" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+        prepend payload = @./part.usda@
+    )
+    {
+        rel material:binding = </board/Looks/checker>
+    }
+
+    def Scope "Looks"
+    {
+        def Material "checker"
+        {
+            token outputs:surface.connect = </board/Looks/checker/surface.outputs:surface>
+
+            def Shader "surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor.connect = </board/Looks/checker/image.outputs:rgb>
+                float inputs:roughness.connect = </board/Looks/checker/image.outputs:g>
+                float inputs:metallic = 0
+                token outputs:surface
+            }
+
+            def Shader "image"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @textures/checker.png@
+                float2 inputs:st.connect = </board/Looks/checker/reader.outputs:result>
+                float3 outputs:rgb
+                float outputs:g
+            }
+
+            def Shader "reader"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname = "st"
+                float2 outputs:result
+            }
+        }
+    }
+}

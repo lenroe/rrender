@@ -1,0 +1,17 @@
+[package]
+name = "rrender-viewer"
+description = "Minimal interactive preview for rrender"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+oidn = ["rrender/oidn", "rrender-scenes/oidn"]
+
+[dependencies]
+rrender-model = { workspace = true, features = ["gltf", "obj", "usd"] }
+rrender.workspace = true
+rrender-scenes = { workspace = true, features = ["physics"] }
+eframe.workspace = true
+wgpu.workspace = true
+glam.workspace = true

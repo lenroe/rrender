@@ -1,0 +1,32 @@
+[package]
+name = "rrender-scenes"
+description = "Scene building for rrender: dataset stages and randomized scenes, physics drops, BOP export, scanned objects, demo scenes"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+default = ["exr"]
+exr = ["rrender/exr", "dep:exr", "dep:half"]
+oidn = ["rrender/oidn"]
+physics = ["dep:rapier3d", "dep:bytemuck"]
+
+[dependencies]
+rrender-model = { workspace = true, features = ["obj", "gltf", "usd"] }
+rrender.workspace = true
+rrender-industrial.workspace = true
+glam.workspace = true
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "tiff"] }
+exr = { version = "1.74", optional = true }
+half = { version = "2", optional = true }
+rapier3d = { version = "0.36", optional = true, features = ["parallel"] }
+bytemuck = { workspace = true, optional = true }
+serde_json = "1"
+
+[[bin]]
+name = "objaverse_check"
+required-features = ["physics"]
+
+[[example]]
+name = "throughput"
+required-features = ["physics"]

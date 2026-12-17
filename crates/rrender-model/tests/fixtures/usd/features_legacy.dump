@@ -1,0 +1,448 @@
+/ PseudoRoot
+  comment = string "a comment"
+  customLayerData = {"creator": string "gen_fixtures", "nested": {"flag": true, "x": 1.50000e0}, "number": 3}
+  defaultPrim = token "World"
+  documentation = string "fixture \"doc\"\nline two"
+  endTimeCode = 2.40000e1
+  startTimeCode = 1.00000e0
+  subLayerOffsets = [(0, 1.00000e0), (1.00000e1, 2.00000e0)]
+  subLayers = ["./sub_a.usda", "sub_b.usdc"]
+  timeCodesPerSecond = 2.40000e1
+/World Prim
+  active = true
+  apiSchemas = listop(prepended ["MaterialBindingAPI", "CollectionAPI:c"])
+  assetInfo = {"identifier": asset "./world.usd", "name": string "world"}
+  customData = {"asset": asset "tex.png", "bool": false, "double": 2.50000e-1, "empty": {}, "inner": {"deep": {"leaf": string "x"}}, "int": -7, "ints": [1, 2, 3], "matrix": [2.00000e0, 0, 0, 0, 0, 2.00000e0, 0, 0, 0, 0, 2.00000e0, 0, 0, 0, 0, 2.00000e0], "string": string "text", "tokens": ["a", "b"], "vec": [1.00000e0, 2.00000e0, 3.50000e0]}
+  hidden = false
+  instanceable = true
+  kind = token "assembly"
+  specifier = Def
+  typeName = token "Xform"
+/World/Animated Prim
+  specifier = Def
+  typeName = token "Xform"
+/World/Animated.label Attribute
+  timeSamples = {1.00000e0: string "one"}
+  typeName = token "string"
+/World/Animated.visibility Attribute
+  timeSamples = {0: token "inherited", 5.00000e0: token "invisible"}
+  typeName = token "token"
+/World/Animated.weights Attribute
+  default = [1.00000e0, 2.00000e0]
+  timeSamples = {-1.00000e0: [0, 1.00000e0, 2.00000e0, 3.00000e0, 4.00000e0, 5.00000e0, 6.00000e0, 7.00000e0, 8.00000e0, 9.00000e0, 1.00000e1, 1.10000e1, 1.20000e1, 1.30000e1, 1.40000e1, 1.50000e1, 1.60000e1, 1.70000e1, 1.80000e1, 1.90000e1], 0: None, 1.00000e1: [5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1]}
+  typeName = token "float[]"
+/World/Animated.xformOp:translate Attribute
+  timeSamples = {1.00000e0: [0, 0, 0], 2.50000e0: [5.00000e-1, 2.50000e-1, -1.00000e0], 3.00000e0: [1.00000e0, 2.00000e0, 3.00000e0]}
+  typeName = token "double3"
+/World/Animated.xformOpOrder Attribute
+  default = ["xformOp:translate"]
+  typeName = token "token[]"
+  variability = token "uniform"
+/World/Arrays Prim
+  specifier = Def
+  typeName = token "Scope"
+/World/Arrays.assets Attribute
+  default = ["a.png", "b/c.exr"]
+  typeName = token "asset[]"
+/World/Arrays.bools Attribute
+  default = [true, false, true]
+  typeName = token "bool[]"
+/World/Arrays.doubles Attribute
+  default = [0, 8.30491e-1, 6.44935e-1, 4.59378e-1, 2.73821e-1, 8.82648e-2, 9.18756e-1, 7.33200e-1, 5.47643e-1, 3.62086e-1, 1.76530e-1, 1.00702e0, 8.21464e-1, 6.35908e-1, 4.50351e-1, 2.64794e-1, 7.92377e-2, 9.09729e-1, 7.24173e-1, 5.38616e-1, 3.53059e-1, 1.67503e-1, 9.97994e-1, 8.12437e-1, 6.26881e-1, 4.41324e-1, 2.55767e-1, 7.02106e-2, 9.00702e-1, 7.15145e-1, 5.29589e-1, 3.44032e-1, 1.58475e-1, 9.88967e-1, 8.03410e-1, 6.17854e-1, 4.32297e-1, 2.46740e-1, 6.11836e-2, 8.91675e-1]
+  typeName = token "double[]"
+/World/Arrays.doubles_integral Attribute
+  default = [0, 1.00000e0, 2.00000e0, 3.00000e0, 4.00000e0, 5.00000e0, 6.00000e0, 7.00000e0, 8.00000e0, 9.00000e0, 1.00000e1, 1.10000e1, 1.20000e1, 1.30000e1, 1.40000e1, 1.50000e1, 1.60000e1, 1.70000e1, 1.80000e1, 1.90000e1, 2.00000e1, 2.10000e1, 2.20000e1, 2.30000e1, 2.40000e1, 2.50000e1, 2.60000e1, 2.70000e1, 2.80000e1, 2.90000e1, 3.00000e1, 3.10000e1, 3.20000e1, 3.30000e1, 3.40000e1, 3.50000e1, 3.60000e1, 3.70000e1, 3.80000e1, 3.90000e1]
+  typeName = token "double[]"
+/World/Arrays.doubles_lut Attribute
+  default = [1.00000e-1, 2.50000e-1, 1.00000e-1, 2.50000e-1, 1.00000e-1, 2.50000e-1, 1.00000e-1, 2.50000e-1, 1.00000e-1, 2.50000e-1, 1.00000e-1, 2.50000e-1, 1.00000e-1, 2.50000e-1, 1.00000e-1, 2.50000e-1, 1.00000e-1, 2.50000e-1, 1.00000e-1, 2.50000e-1, 1.00000e-1, 2.50000e-1, 1.00000e-1, 2.50000e-1, 1.00000e-1, 2.50000e-1, 1.00000e-1, 2.50000e-1, 1.00000e-1, 2.50000e-1, 1.00000e-1, 2.50000e-1, 1.00000e-1, 2.50000e-1, 1.00000e-1, 2.50000e-1, 1.00000e-1, 2.50000e-1, 1.00000e-1, 2.50000e-1]
+  typeName = token "double[]"
+/World/Arrays.floats Attribute
+  default = [1.00000e-1, 2.00000e-1, 3.00000e-1]
+  typeName = token "float[]"
+/World/Arrays.floats_integral Attribute
+  default = [-5.00000e1, -4.70000e1, -4.40000e1, -4.10000e1, -3.80000e1, -3.50000e1, -3.20000e1, -2.90000e1, -2.60000e1, -2.30000e1, -2.00000e1, -1.70000e1, -1.40000e1, -1.10000e1, -8.00000e0, -5.00000e0, -2.00000e0, 1.00000e0, 4.00000e0, 7.00000e0, 1.00000e1, 1.30000e1, 1.60000e1, 1.90000e1, 2.20000e1, 2.50000e1, 2.80000e1, 3.10000e1, 3.40000e1, 3.70000e1, 4.00000e1, 4.30000e1, 4.60000e1, 4.90000e1, 5.20000e1, 5.50000e1, 5.80000e1, 6.10000e1, 6.40000e1, 6.70000e1, 7.00000e1, 7.30000e1, 7.60000e1, 7.90000e1, 8.20000e1, 8.50000e1, 8.80000e1, 9.10000e1, 9.40000e1, 9.70000e1, 1.00000e2, 1.03000e2, 1.06000e2, 1.09000e2, 1.12000e2, 1.15000e2, 1.18000e2, 1.21000e2, 1.24000e2, 1.27000e2, 1.30000e2, 1.33000e2, 1.36000e2, 1.39000e2, 1.42000e2, 1.45000e2, 1.48000e2, 1.51000e2, 1.54000e2, 1.57000e2, 1.60000e2, 1.63000e2, 1.66000e2, 1.69000e2, 1.72000e2, 1.75000e2, 1.78000e2, 1.81000e2, 1.84000e2, 1.87000e2, 1.90000e2, 1.93000e2, 1.96000e2, 1.99000e2, 2.02000e2, 2.05000e2, 2.08000e2, 2.11000e2, 2.14000e2, 2.17000e2, 2.20000e2, 2.23000e2, 2.26000e2, 2.29000e2, 2.32000e2, 2.35000e2, 2.38000e2, 2.41000e2, 2.44000e2, 2.47000e2]
+  typeName = token "float[]"
+/World/Arrays.floats_lut Attribute
+  default = [1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1, 1.00000e-1, 2.50000e-1, 7.00000e-1]
+  typeName = token "float[]"
+/World/Arrays.floats_random Attribute
+  default = [0, 8.30491e-1, 6.44935e-1, 4.59378e-1, 2.73821e-1, 8.82648e-2, 9.18756e-1, 7.33200e-1, 5.47643e-1, 3.62086e-1, 1.76530e-1, 1.00702e0, 8.21464e-1, 6.35908e-1, 4.50351e-1, 2.64794e-1, 7.92377e-2, 9.09729e-1, 7.24173e-1, 5.38616e-1, 3.53059e-1, 1.67503e-1, 9.97994e-1, 8.12437e-1, 6.26881e-1, 4.41324e-1, 2.55767e-1, 7.02106e-2, 9.00702e-1, 7.15145e-1, 5.29589e-1, 3.44032e-1, 1.58475e-1, 9.88967e-1, 8.03410e-1, 6.17854e-1, 4.32297e-1, 2.46740e-1, 6.11835e-2, 8.91675e-1, 7.06118e-1, 5.20562e-1, 3.35005e-1, 1.49448e-1, 9.79940e-1, 7.94383e-1, 6.08826e-1, 4.23270e-1, 2.37713e-1, 5.21565e-2, 8.82648e-1, 6.97091e-1, 5.11535e-1, 3.25978e-1, 1.40421e-1, 9.70913e-1, 7.85356e-1, 5.99799e-1, 4.14243e-1, 2.28686e-1, 4.31294e-2, 8.73621e-1, 6.88064e-1, 5.02508e-1, 3.16951e-1, 1.31394e-1, 9.61886e-1, 7.76329e-1, 5.90772e-1, 4.05216e-1, 2.19659e-1, 3.41023e-2, 8.64594e-1, 6.79037e-1, 4.93480e-1, 3.07924e-1, 1.22367e-1, 9.52859e-1, 7.67302e-1, 5.81745e-1, 3.96189e-1, 2.10632e-1, 2.50752e-2, 8.55567e-1, 6.70010e-1, 4.84453e-1, 2.98897e-1, 1.13340e-1, 9.43832e-1, 7.58275e-1, 5.72718e-1, 3.87161e-1, 2.01605e-1, 1.60481e-2, 8.46540e-1, 6.60983e-1, 4.75426e-1, 2.89870e-1, 1.04313e-1, 9.34804e-1]
+  typeName = token "float[]"
+/World/Arrays.halfs Attribute
+  default = [5.00000e-1, -2.00000e0, 1.01328e-6, 6.55040e4]
+  typeName = token "half[]"
+/World/Arrays.halfs_big Attribute
+  default = [0, 5.00000e-1, 1.00000e0, 1.25000e-1, 6.25000e-1, 1.12500e0, 2.50000e-1, 7.50000e-1, 1.25000e0, 3.75000e-1, 8.75000e-1, 0, 5.00000e-1, 1.00000e0, 1.25000e-1, 6.25000e-1, 1.12500e0, 2.50000e-1, 7.50000e-1, 1.25000e0, 3.75000e-1, 8.75000e-1, 0, 5.00000e-1, 1.00000e0, 1.25000e-1, 6.25000e-1, 1.12500e0, 2.50000e-1, 7.50000e-1, 1.25000e0, 3.75000e-1, 8.75000e-1, 0, 5.00000e-1, 1.00000e0, 1.25000e-1, 6.25000e-1, 1.12500e0, 2.50000e-1, 7.50000e-1, 1.25000e0, 3.75000e-1, 8.75000e-1, 0, 5.00000e-1, 1.00000e0, 1.25000e-1, 6.25000e-1, 1.12500e0, 2.50000e-1, 7.50000e-1, 1.25000e0, 3.75000e-1, 8.75000e-1, 0, 5.00000e-1, 1.00000e0, 1.25000e-1, 6.25000e-1, 1.12500e0, 2.50000e-1, 7.50000e-1, 1.25000e0]
+  typeName = token "half[]"
+/World/Arrays.int64s_big Attribute
+  default = [13743895347195, 13065290514427, 12403865550843, 11759620456443, 11132555231227, 10522669875195, 9929964388347, 9354438770683, 8796093022203, 8254927142907, 7730941132795, 7224134991867, 6734508720123, 6262062317563, 5806795784187, 5368709119995, 4947802324987, 4544075399163, 4157528342523, 3788161155067, 3435973836795, 3100966387707, 2783138807803, 2482491097083, 2199023255547, 1932735283195, 1683627180027, 1451698946043, 1236950581243, 1039382085627, 858993459195, 695784701947, 549755813883, 420906795003, 309237645307, 214748364795, 137438953467, 77309411323, 34359738363, 8589934587, -5, 8589934587, 34359738363, 77309411323, 137438953467, 214748364795, 309237645307, 420906795003, 549755813883, 695784701947, 858993459195, 1039382085627, 1236950581243, 1451698946043, 1683627180027, 1932735283195, 2199023255547, 2482491097083, 2783138807803, 3100966387707, 3435973836795, 3788161155067, 4157528342523, 4544075399163, 4947802324987, 5368709119995, 5806795784187, 6262062317563, 6734508720123, 7224134991867, 7730941132795, 8254927142907, 8796093022203, 9354438770683, 9929964388347, 10522669875195, 11132555231227, 11759620456443, 12403865550843, 13065290514427]
+  typeName = token "int64[]"
+/World/Arrays.ints_big Attribute
+  default = [-500, 419, 338, 257, 176, 95, 14, -67, -148, -229, -310, -391, -472, 447, 366, 285, 204, 123, 42, -39, -120, -201, -282, -363, -444, 475, 394, 313, 232, 151, 70, -11, -92, -173, -254, -335, -416, -497, 422, 341, 260, 179, 98, 17, -64, -145, -226, -307, -388, -469, 450, 369, 288, 207, 126, 45, -36, -117, -198, -279, -360, -441, 478, 397, 316, 235, 154, 73, -8, -89, -170, -251, -332, -413, -494, 425, 344, 263, 182, 101, 20, -61, -142, -223, -304, -385, -466, 453, 372, 291, 210, 129, 48, -33, -114, -195, -276, -357, -438, 481, 400, 319, 238, 157, 76, -5, -86, -167, -248, -329, -410, -491, 428, 347, 266, 185, 104, 23, -58, -139, -220, -301, -382, -463, 456, 375, 294, 213, 132, 51, -30, -111, -192, -273, -354, -435, 484, 403, 322, 241, 160, 79, -2, -83, -164, -245, -326, -407, -488, 431, 350, 269, 188, 107, 26, -55, -136, -217, -298, -379, -460, 459, 378, 297, 216, 135, 54, -27, -108, -189, -270, -351, -432, 487, 406, 325, 244, 163, 82, 1, -80, -161, -242, -323, -404, -485, 434, 353, 272, 191, 110, 29, -52, -133, -214, -295, -376, -457, 462, 381, 2147483647, -2147483648, 0, 100000]
+  typeName = token "int[]"
+/World/Arrays.ints_empty Attribute
+  default = []
+  typeName = token "int[]"
+/World/Arrays.ints_runs Attribute
+  default = [0, 0, 0, 1, 1, 1, 2, 2, 2, 3, 3, 3, 4, 4, 4, 5, 5, 5, 6, 6, 6, 7, 7, 7, 8, 8, 8, 9, 9, 9, 10, 10, 10, 11, 11, 11, 12, 12, 12, 13, 13, 13, 14, 14, 14, 15, 15, 15, 16, 16, 16, 17, 17, 17, 18, 18, 18, 19, 19, 19, 20, 20, 20, 21, 21, 21, 22, 22, 22, 23, 23, 23, 24, 24, 24, 25, 25, 25, 26, 26, 26, 27, 27, 27, 28, 28, 28, 29, 29, 29, 30, 30, 30, 31, 31, 31, 32, 32, 32, 33, 33, 33, 34, 34, 34, 35, 35, 35, 36, 36, 36, 37, 37, 37, 38, 38, 38, 39, 39, 39, 40, 40, 40, 41, 41, 41, 42, 42, 42, 43, 43, 43, 44, 44, 44, 45, 45, 45, 46, 46, 46, 47, 47, 47, 48, 48, 48, 49, 49, 49, 50, 50, 50, 51, 51, 51, 52, 52, 52, 53, 53, 53, 54, 54, 54, 55, 55, 55, 56, 56, 56, 57, 57, 57, 58, 58, 58, 59, 59, 59, 60, 60, 60, 61, 61, 61, 62, 62, 62, 63, 63, 63, 64, 64, 64, 65, 65, 65, 66, 66, 66, 67, 67, 67, 68, 68, 68, 69, 69, 69, 70, 70, 70, 71, 71, 71, 72, 72, 72, 73, 73, 73, 74, 74, 74, 75, 75, 75, 76, 76, 76, 77, 77, 77, 78, 78, 78, 79, 79, 79, 80, 80, 80, 81, 81, 81, 82, 82, 82, 83, 83, 83, 84, 84, 84, 85, 85, 85, 86, 86, 86, 87, 87, 87, 88, 88, 88, 89, 89, 89, 90, 90, 90, 91, 91, 91, 92, 92, 92, 93, 93, 93, 94, 94, 94, 95, 95, 95, 96, 96, 96, 97, 97, 97, 98, 98, 98, 99, 99, 99]
+  typeName = token "int[]"
+/World/Arrays.ints_small Attribute
+  default = [3, -1, 4]
+  typeName = token "int[]"
+/World/Arrays.m2s Attribute
+  default = [[1.00000e0, 2.00000e0, 3.00000e0, 4.00000e0]]
+  typeName = token "matrix2d[]"
+/World/Arrays.m3s Attribute
+  default = [[1.00000e0, 0, 0, 0, 1.00000e0, 0, 0, 0, 1.00000e0], [0, 1.00000e0, 2.00000e0, 3.00000e0, 4.00000e0, 5.00000e0, 6.00000e0, 7.00000e0, 8.00000e0]]
+  typeName = token "matrix3d[]"
+/World/Arrays.m4s Attribute
+  default = [[0, 1.00000e0, 2.00000e0, 3.00000e0, 4.00000e0, 5.00000e0, 6.00000e0, 7.00000e0, 8.00000e0, 9.00000e0, 1.00000e1, 1.10000e1, 1.20000e1, 1.30000e1, 1.40000e1, 1.50000e1], [3.00000e0, 0, 0, 0, 0, 3.00000e0, 0, 0, 0, 0, 3.00000e0, 0, 0, 0, 0, 3.00000e0]]
+  typeName = token "matrix4d[]"
+/World/Arrays.points Attribute
+  default = [[0, 0, 0], [1.00000e0, -1.00000e0, 5.00000e-1], [2.00000e0, -2.00000e0, 1.00000e0], [3.00000e0, -3.00000e0, 1.50000e0], [4.00000e0, -4.00000e0, 2.00000e0], [5.00000e0, -5.00000e0, 2.50000e0], [6.00000e0, -6.00000e0, 3.00000e0], [7.00000e0, -7.00000e0, 3.50000e0], [8.00000e0, -8.00000e0, 4.00000e0], [9.00000e0, -9.00000e0, 4.50000e0], [1.00000e1, -1.00000e1, 5.00000e0], [1.10000e1, -1.10000e1, 5.50000e0], [1.20000e1, -1.20000e1, 6.00000e0], [1.30000e1, -1.30000e1, 6.50000e0], [1.40000e1, -1.40000e1, 7.00000e0], [1.50000e1, -1.50000e1, 7.50000e0], [1.60000e1, -1.60000e1, 8.00000e0], [1.70000e1, -1.70000e1, 8.50000e0], [1.80000e1, -1.80000e1, 9.00000e0], [1.90000e1, -1.90000e1, 9.50000e0], [2.00000e1, -2.00000e1, 1.00000e1], [2.10000e1, -2.10000e1, 1.05000e1], [2.20000e1, -2.20000e1, 1.10000e1], [2.30000e1, -2.30000e1, 1.15000e1], [2.40000e1, -2.40000e1, 1.20000e1], [2.50000e1, -2.50000e1, 1.25000e1], [2.60000e1, -2.60000e1, 1.30000e1], [2.70000e1, -2.70000e1, 1.35000e1], [2.80000e1, -2.80000e1, 1.40000e1], [2.90000e1, -2.90000e1, 1.45000e1]]
+  typeName = token "point3f[]"
+/World/Arrays.qds Attribute
+  default = [[0, 0, 0, 1.00000e0], [5.00000e-1, 5.00000e-1, 5.00000e-1, 5.00000e-1]]
+  typeName = token "quatd[]"
+/World/Arrays.qfs Attribute
+  default = [[2.00000e-1, 3.00000e-1, 4.00000e-1, 1.00000e-1]]
+  typeName = token "quatf[]"
+/World/Arrays.qhs Attribute
+  default = [[1.00000e0, 2.00000e0, 3.00000e0, 5.00000e-1]]
+  typeName = token "quath[]"
+/World/Arrays.strings Attribute
+  default = ["a", "b c", ""]
+  typeName = token "string[]"
+/World/Arrays.tokens Attribute
+  default = ["x", "y", "x"]
+  typeName = token "token[]"
+/World/Arrays.uchars Attribute
+  default = [0, 1, 255]
+  typeName = token "uchar[]"
+/World/Arrays.uint64s_big Attribute
+  default = [-9223372036854775808, -9223372036854775805, -9223372036854775802, -9223372036854775799, -9223372036854775796, -9223372036854775793, -9223372036854775790, -9223372036854775787, -9223372036854775784, -9223372036854775781, -9223372036854775778, -9223372036854775775, -9223372036854775772, -9223372036854775769, -9223372036854775766, -9223372036854775763, -9223372036854775760, -9223372036854775757, -9223372036854775754, -9223372036854775751, -9223372036854775748, -9223372036854775745, -9223372036854775742, -9223372036854775739, -9223372036854775736, -9223372036854775733, -9223372036854775730, -9223372036854775727, -9223372036854775724, -9223372036854775721, -9223372036854775718, -9223372036854775715, -9223372036854775712, -9223372036854775709, -9223372036854775706, -9223372036854775703, -9223372036854775700, -9223372036854775697, -9223372036854775694, -9223372036854775691]
+  typeName = token "uint64[]"
+/World/Arrays.uints_big Attribute
+  default = [4000000000, 3999987655, 3999975310, 3999962965, 3999950620, 3999938275, 3999925930, 3999913585, 3999901240, 3999888895, 3999876550, 3999864205, 3999851860, 3999839515, 3999827170, 3999814825, 3999802480, 3999790135, 3999777790, 3999765445, 3999753100, 3999740755, 3999728410, 3999716065, 3999703720, 3999691375, 3999679030, 3999666685, 3999654340, 3999641995, 3999629650, 3999617305, 3999604960, 3999592615, 3999580270, 3999567925, 3999555580, 3999543235, 3999530890, 3999518545, 3999506200, 3999493855, 3999481510, 3999469165, 3999456820, 3999444475, 3999432130, 3999419785, 3999407440, 3999395095, 3999382750, 3999370405, 3999358060, 3999345715, 3999333370, 3999321025, 3999308680, 3999296335, 3999283990, 3999271645, 3999259300, 3999246955, 3999234610, 3999222265]
+  typeName = token "uint[]"
+/World/Arrays.v2d Attribute
+  default = [[0, 2.50000e-1], [1.00000e0, 1.25000e0], [2.00000e0, 2.25000e0], [3.00000e0, 3.25000e0], [4.00000e0, 4.25000e0], [5.00000e0, 5.25000e0], [6.00000e0, 6.25000e0], [7.00000e0, 7.25000e0], [8.00000e0, 8.25000e0], [9.00000e0, 9.25000e0], [1.00000e1, 1.02500e1], [1.10000e1, 1.12500e1], [1.20000e1, 1.22500e1], [1.30000e1, 1.32500e1], [1.40000e1, 1.42500e1], [1.50000e1, 1.52500e1], [1.60000e1, 1.62500e1], [1.70000e1, 1.72500e1], [1.80000e1, 1.82500e1], [1.90000e1, 1.92500e1]]
+  typeName = token "double2[]"
+/World/Arrays.v2f Attribute
+  default = [[0, 2.50000e-1], [1.00000e0, 1.25000e0], [2.00000e0, 2.25000e0], [3.00000e0, 3.25000e0], [4.00000e0, 4.25000e0], [5.00000e0, 5.25000e0], [6.00000e0, 6.25000e0], [7.00000e0, 7.25000e0], [8.00000e0, 8.25000e0], [9.00000e0, 9.25000e0], [1.00000e1, 1.02500e1], [1.10000e1, 1.12500e1], [1.20000e1, 1.22500e1], [1.30000e1, 1.32500e1], [1.40000e1, 1.42500e1], [1.50000e1, 1.52500e1], [1.60000e1, 1.62500e1], [1.70000e1, 1.72500e1], [1.80000e1, 1.82500e1], [1.90000e1, 1.92500e1]]
+  typeName = token "float2[]"
+/World/Arrays.v2h Attribute
+  default = [[0, 2.50000e-1], [1.00000e0, 1.25000e0], [2.00000e0, 2.25000e0], [3.00000e0, 3.25000e0], [4.00000e0, 4.25000e0], [5.00000e0, 5.25000e0], [6.00000e0, 6.25000e0], [7.00000e0, 7.25000e0], [8.00000e0, 8.25000e0], [9.00000e0, 9.25000e0], [1.00000e1, 1.02500e1], [1.10000e1, 1.12500e1], [1.20000e1, 1.22500e1], [1.30000e1, 1.32500e1], [1.40000e1, 1.42500e1], [1.50000e1, 1.52500e1], [1.60000e1, 1.62500e1], [1.70000e1, 1.72500e1], [1.80000e1, 1.82500e1], [1.90000e1, 1.92500e1]]
+  typeName = token "half2[]"
+/World/Arrays.v2i Attribute
+  default = [[0, 1.00000e0], [1.00000e1, 1.10000e1], [2.00000e1, 2.10000e1], [3.00000e1, 3.10000e1], [4.00000e1, 4.10000e1], [5.00000e1, 5.10000e1], [6.00000e1, 6.10000e1], [7.00000e1, 7.10000e1], [8.00000e1, 8.10000e1], [9.00000e1, 9.10000e1], [1.00000e2, 1.01000e2], [1.10000e2, 1.11000e2], [1.20000e2, 1.21000e2], [1.30000e2, 1.31000e2], [1.40000e2, 1.41000e2], [1.50000e2, 1.51000e2], [1.60000e2, 1.61000e2], [1.70000e2, 1.71000e2], [1.80000e2, 1.81000e2], [1.90000e2, 1.91000e2]]
+  typeName = token "int2[]"
+/World/Arrays.v3d Attribute
+  default = [[0, 2.50000e-1, 5.00000e-1], [1.00000e0, 1.25000e0, 1.50000e0], [2.00000e0, 2.25000e0, 2.50000e0], [3.00000e0, 3.25000e0, 3.50000e0], [4.00000e0, 4.25000e0, 4.50000e0], [5.00000e0, 5.25000e0, 5.50000e0], [6.00000e0, 6.25000e0, 6.50000e0], [7.00000e0, 7.25000e0, 7.50000e0], [8.00000e0, 8.25000e0, 8.50000e0], [9.00000e0, 9.25000e0, 9.50000e0], [1.00000e1, 1.02500e1, 1.05000e1], [1.10000e1, 1.12500e1, 1.15000e1], [1.20000e1, 1.22500e1, 1.25000e1], [1.30000e1, 1.32500e1, 1.35000e1], [1.40000e1, 1.42500e1, 1.45000e1], [1.50000e1, 1.52500e1, 1.55000e1], [1.60000e1, 1.62500e1, 1.65000e1], [1.70000e1, 1.72500e1, 1.75000e1], [1.80000e1, 1.82500e1, 1.85000e1], [1.90000e1, 1.92500e1, 1.95000e1]]
+  typeName = token "double3[]"
+/World/Arrays.v3f Attribute
+  default = [[0, 2.50000e-1, 5.00000e-1], [1.00000e0, 1.25000e0, 1.50000e0], [2.00000e0, 2.25000e0, 2.50000e0], [3.00000e0, 3.25000e0, 3.50000e0], [4.00000e0, 4.25000e0, 4.50000e0], [5.00000e0, 5.25000e0, 5.50000e0], [6.00000e0, 6.25000e0, 6.50000e0], [7.00000e0, 7.25000e0, 7.50000e0], [8.00000e0, 8.25000e0, 8.50000e0], [9.00000e0, 9.25000e0, 9.50000e0], [1.00000e1, 1.02500e1, 1.05000e1], [1.10000e1, 1.12500e1, 1.15000e1], [1.20000e1, 1.22500e1, 1.25000e1], [1.30000e1, 1.32500e1, 1.35000e1], [1.40000e1, 1.42500e1, 1.45000e1], [1.50000e1, 1.52500e1, 1.55000e1], [1.60000e1, 1.62500e1, 1.65000e1], [1.70000e1, 1.72500e1, 1.75000e1], [1.80000e1, 1.82500e1, 1.85000e1], [1.90000e1, 1.92500e1, 1.95000e1]]
+  typeName = token "float3[]"
+/World/Arrays.v3h Attribute
+  default = [[0, 2.50000e-1, 5.00000e-1], [1.00000e0, 1.25000e0, 1.50000e0], [2.00000e0, 2.25000e0, 2.50000e0], [3.00000e0, 3.25000e0, 3.50000e0], [4.00000e0, 4.25000e0, 4.50000e0], [5.00000e0, 5.25000e0, 5.50000e0], [6.00000e0, 6.25000e0, 6.50000e0], [7.00000e0, 7.25000e0, 7.50000e0], [8.00000e0, 8.25000e0, 8.50000e0], [9.00000e0, 9.25000e0, 9.50000e0], [1.00000e1, 1.02500e1, 1.05000e1], [1.10000e1, 1.12500e1, 1.15000e1], [1.20000e1, 1.22500e1, 1.25000e1], [1.30000e1, 1.32500e1, 1.35000e1], [1.40000e1, 1.42500e1, 1.45000e1], [1.50000e1, 1.52500e1, 1.55000e1], [1.60000e1, 1.62500e1, 1.65000e1], [1.70000e1, 1.72500e1, 1.75000e1], [1.80000e1, 1.82500e1, 1.85000e1], [1.90000e1, 1.92500e1, 1.95000e1]]
+  typeName = token "half3[]"
+/World/Arrays.v3i Attribute
+  default = [[0, 1.00000e0, 2.00000e0], [1.00000e1, 1.10000e1, 1.20000e1], [2.00000e1, 2.10000e1, 2.20000e1], [3.00000e1, 3.10000e1, 3.20000e1], [4.00000e1, 4.10000e1, 4.20000e1], [5.00000e1, 5.10000e1, 5.20000e1], [6.00000e1, 6.10000e1, 6.20000e1], [7.00000e1, 7.10000e1, 7.20000e1], [8.00000e1, 8.10000e1, 8.20000e1], [9.00000e1, 9.10000e1, 9.20000e1], [1.00000e2, 1.01000e2, 1.02000e2], [1.10000e2, 1.11000e2, 1.12000e2], [1.20000e2, 1.21000e2, 1.22000e2], [1.30000e2, 1.31000e2, 1.32000e2], [1.40000e2, 1.41000e2, 1.42000e2], [1.50000e2, 1.51000e2, 1.52000e2], [1.60000e2, 1.61000e2, 1.62000e2], [1.70000e2, 1.71000e2, 1.72000e2], [1.80000e2, 1.81000e2, 1.82000e2], [1.90000e2, 1.91000e2, 1.92000e2]]
+  typeName = token "int3[]"
+/World/Arrays.v4d Attribute
+  default = [[0, 2.50000e-1, 5.00000e-1, 7.50000e-1], [1.00000e0, 1.25000e0, 1.50000e0, 1.75000e0], [2.00000e0, 2.25000e0, 2.50000e0, 2.75000e0], [3.00000e0, 3.25000e0, 3.50000e0, 3.75000e0], [4.00000e0, 4.25000e0, 4.50000e0, 4.75000e0], [5.00000e0, 5.25000e0, 5.50000e0, 5.75000e0], [6.00000e0, 6.25000e0, 6.50000e0, 6.75000e0], [7.00000e0, 7.25000e0, 7.50000e0, 7.75000e0], [8.00000e0, 8.25000e0, 8.50000e0, 8.75000e0], [9.00000e0, 9.25000e0, 9.50000e0, 9.75000e0], [1.00000e1, 1.02500e1, 1.05000e1, 1.07500e1], [1.10000e1, 1.12500e1, 1.15000e1, 1.17500e1], [1.20000e1, 1.22500e1, 1.25000e1, 1.27500e1], [1.30000e1, 1.32500e1, 1.35000e1, 1.37500e1], [1.40000e1, 1.42500e1, 1.45000e1, 1.47500e1], [1.50000e1, 1.52500e1, 1.55000e1, 1.57500e1], [1.60000e1, 1.62500e1, 1.65000e1, 1.67500e1], [1.70000e1, 1.72500e1, 1.75000e1, 1.77500e1], [1.80000e1, 1.82500e1, 1.85000e1, 1.87500e1], [1.90000e1, 1.92500e1, 1.95000e1, 1.97500e1]]
+  typeName = token "double4[]"
+/World/Arrays.v4f Attribute
+  default = [[0, 2.50000e-1, 5.00000e-1, 7.50000e-1], [1.00000e0, 1.25000e0, 1.50000e0, 1.75000e0], [2.00000e0, 2.25000e0, 2.50000e0, 2.75000e0], [3.00000e0, 3.25000e0, 3.50000e0, 3.75000e0], [4.00000e0, 4.25000e0, 4.50000e0, 4.75000e0], [5.00000e0, 5.25000e0, 5.50000e0, 5.75000e0], [6.00000e0, 6.25000e0, 6.50000e0, 6.75000e0], [7.00000e0, 7.25000e0, 7.50000e0, 7.75000e0], [8.00000e0, 8.25000e0, 8.50000e0, 8.75000e0], [9.00000e0, 9.25000e0, 9.50000e0, 9.75000e0], [1.00000e1, 1.02500e1, 1.05000e1, 1.07500e1], [1.10000e1, 1.12500e1, 1.15000e1, 1.17500e1], [1.20000e1, 1.22500e1, 1.25000e1, 1.27500e1], [1.30000e1, 1.32500e1, 1.35000e1, 1.37500e1], [1.40000e1, 1.42500e1, 1.45000e1, 1.47500e1], [1.50000e1, 1.52500e1, 1.55000e1, 1.57500e1], [1.60000e1, 1.62500e1, 1.65000e1, 1.67500e1], [1.70000e1, 1.72500e1, 1.75000e1, 1.77500e1], [1.80000e1, 1.82500e1, 1.85000e1, 1.87500e1], [1.90000e1, 1.92500e1, 1.95000e1, 1.97500e1]]
+  typeName = token "float4[]"
+/World/Arrays.v4h Attribute
+  default = [[0, 2.50000e-1, 5.00000e-1, 7.50000e-1], [1.00000e0, 1.25000e0, 1.50000e0, 1.75000e0], [2.00000e0, 2.25000e0, 2.50000e0, 2.75000e0], [3.00000e0, 3.25000e0, 3.50000e0, 3.75000e0], [4.00000e0, 4.25000e0, 4.50000e0, 4.75000e0], [5.00000e0, 5.25000e0, 5.50000e0, 5.75000e0], [6.00000e0, 6.25000e0, 6.50000e0, 6.75000e0], [7.00000e0, 7.25000e0, 7.50000e0, 7.75000e0], [8.00000e0, 8.25000e0, 8.50000e0, 8.75000e0], [9.00000e0, 9.25000e0, 9.50000e0, 9.75000e0], [1.00000e1, 1.02500e1, 1.05000e1, 1.07500e1], [1.10000e1, 1.12500e1, 1.15000e1, 1.17500e1], [1.20000e1, 1.22500e1, 1.25000e1, 1.27500e1], [1.30000e1, 1.32500e1, 1.35000e1, 1.37500e1], [1.40000e1, 1.42500e1, 1.45000e1, 1.47500e1], [1.50000e1, 1.52500e1, 1.55000e1, 1.57500e1], [1.60000e1, 1.62500e1, 1.65000e1, 1.67500e1], [1.70000e1, 1.72500e1, 1.75000e1, 1.77500e1], [1.80000e1, 1.82500e1, 1.85000e1, 1.87500e1], [1.90000e1, 1.92500e1, 1.95000e1, 1.97500e1]]
+  typeName = token "half4[]"
+/World/Arrays.v4i Attribute
+  default = [[0, 1.00000e0, 2.00000e0, 3.00000e0], [1.00000e1, 1.10000e1, 1.20000e1, 1.30000e1], [2.00000e1, 2.10000e1, 2.20000e1, 2.30000e1], [3.00000e1, 3.10000e1, 3.20000e1, 3.30000e1], [4.00000e1, 4.10000e1, 4.20000e1, 4.30000e1], [5.00000e1, 5.10000e1, 5.20000e1, 5.30000e1], [6.00000e1, 6.10000e1, 6.20000e1, 6.30000e1], [7.00000e1, 7.10000e1, 7.20000e1, 7.30000e1], [8.00000e1, 8.10000e1, 8.20000e1, 8.30000e1], [9.00000e1, 9.10000e1, 9.20000e1, 9.30000e1], [1.00000e2, 1.01000e2, 1.02000e2, 1.03000e2], [1.10000e2, 1.11000e2, 1.12000e2, 1.13000e2], [1.20000e2, 1.21000e2, 1.22000e2, 1.23000e2], [1.30000e2, 1.31000e2, 1.32000e2, 1.33000e2], [1.40000e2, 1.41000e2, 1.42000e2, 1.43000e2], [1.50000e2, 1.51000e2, 1.52000e2, 1.53000e2], [1.60000e2, 1.61000e2, 1.62000e2, 1.63000e2], [1.70000e2, 1.71000e2, 1.72000e2, 1.73000e2], [1.80000e2, 1.81000e2, 1.82000e2, 1.83000e2], [1.90000e2, 1.91000e2, 1.92000e2, 1.93000e2]]
+  typeName = token "int4[]"
+/World/Cleared Prim
+  references = listop(explicit [])
+  specifier = Def
+/World/Composed Prim
+  references = listop(explicit [@./a.usd@</A> (5.00000e0, 5.00000e-1), @@</World/Looks> (0, 1.00000e0)])
+  specifier = Def
+  typeName = token "Xform"
+/World/Composed2 Prim
+  inheritPaths = listop(explicit ["/_class_Thing"])
+  references = listop(prepended [@b.usda@<> (-1.00000e0, 1.00000e0)]; appended [@c.usdc@</C> (0, 1.00000e0)]; deleted [@d.usd@<> (0, 1.00000e0)])
+  specializes = listop(added ["/World/Scalars"]; ordered ["/World/Scalars"])
+/World/Looks Prim
+  specifier = Def
+  typeName = token "Scope"
+/World/Looks/M Prim
+  specifier = Def
+  typeName = token "Material"
+/World/Looks/M.outputs:surface Attribute
+  connectionPaths = listop(explicit ["/World/Looks/M/S.outputs:surface"])
+  typeName = token "token"
+/World/Looks/M/S Prim
+  specifier = Def
+  typeName = token "Shader"
+/World/Looks/M/S.info:id Attribute
+  default = token "UsdPreviewSurface"
+  typeName = token "token"
+  variability = token "uniform"
+/World/Looks/M/S.inputs:file Attribute
+  colorSpace = token "sRGB"
+  default = asset "@weird@.png"
+  typeName = token "asset"
+/World/Looks/M/S.outputs:surface Attribute
+  typeName = token "token"
+/World/Rels Prim
+  specifier = Def
+  typeName = token "Scope"
+/World/Rels.empty Relationship
+  custom = true
+  variability = token "uniform"
+/World/Rels.material:binding Relationship
+  targetPaths = listop(explicit ["/World/Looks/M"])
+  variability = token "uniform"
+/World/Rels.proxies Relationship
+  custom = true
+  targetPaths = listop(prepended ["/World/Scalars", "/World/Arrays"]; appended ["/World/Rels"]; deleted ["/World/Old"])
+  variability = token "uniform"
+/World/Scalars Prim
+  specifier = Def
+  typeName = token "Scope"
+/World/Scalars.a Attribute
+  default = asset "./textures/a.png"
+  typeName = token "asset"
+/World/Scalars.allowed Attribute
+  allowedTokens = ["x", "y"]
+  default = token "x"
+  typeName = token "token"
+/World/Scalars.b Attribute
+  default = true
+  typeName = token "bool"
+/World/Scalars.blocked Attribute
+  default = None
+  typeName = token "float"
+/World/Scalars.color Attribute
+  default = [2.00000e-1, 4.00000e-1, 6.00000e-1]
+  typeName = token "color3f"
+/World/Scalars.custom_attr Attribute
+  custom = true
+  default = 1.00000e0
+  displayGroup = string "group"
+  documentation = string "doc"
+  elementSize = 2
+  interpolation = token "vertex"
+  typeName = token "float"
+/World/Scalars.d Attribute
+  default = 1.00000e-1
+  typeName = token "double"
+/World/Scalars.d_inline Attribute
+  default = 5.00000e-1
+  typeName = token "double"
+/World/Scalars.f Attribute
+  default = 1.00000e-1
+  typeName = token "float"
+/World/Scalars.h Attribute
+  default = 3.33008e-1
+  typeName = token "half"
+/World/Scalars.i64_big Attribute
+  default = -1099511627776
+  typeName = token "int64"
+/World/Scalars.i64_small Attribute
+  default = -5
+  typeName = token "int64"
+/World/Scalars.i_big Attribute
+  default = -2147483647
+  typeName = token "int"
+/World/Scalars.i_small Attribute
+  default = -5
+  typeName = token "int"
+/World/Scalars.m2 Attribute
+  default = [1.00000e0, 2.00000e0, 3.00000e0, 4.00000e0]
+  typeName = token "matrix2d"
+/World/Scalars.m3 Attribute
+  default = [1.00000e0, 2.00000e0, 3.00000e0, 4.00000e0, 5.00000e0, 6.00000e0, 7.00000e0, 8.00000e0, 9.50000e0]
+  typeName = token "matrix3d"
+/World/Scalars.m3_inline Attribute
+  default = [2.00000e0, 0, 0, 0, 2.00000e0, 0, 0, 0, 2.00000e0]
+  typeName = token "matrix3d"
+/World/Scalars.m4 Attribute
+  default = [1.00000e0, 2.00000e0, 3.00000e0, 4.00000e0, 5.00000e0, 6.00000e0, 7.00000e0, 8.00000e0, 9.00000e0, 1.00000e1, 1.10000e1, 1.20000e1, 1.30000e1, 1.40000e1, 1.50000e1, 1.62500e1]
+  typeName = token "matrix4d"
+/World/Scalars.m4_identity Attribute
+  default = [1.00000e0, 0, 0, 0, 0, 1.00000e0, 0, 0, 0, 0, 1.00000e0, 0, 0, 0, 0, 1.00000e0]
+  typeName = token "matrix4d"
+/World/Scalars.private_attr Attribute
+  default = 2.00000e0
+  permission = token "private"
+  typeName = token "float"
+/World/Scalars.qd Attribute
+  default = [1.00000e-1, 2.00000e-1, 3.00000e-1, 5.00000e-1]
+  typeName = token "quatd"
+/World/Scalars.qf Attribute
+  default = [-1.00000e0, 2.00000e0, 3.00000e0, 2.50000e-1]
+  typeName = token "quatf"
+/World/Scalars.qh Attribute
+  default = [0, 5.00000e-1, 0, 1.00000e0]
+  typeName = token "quath"
+/World/Scalars.s Attribute
+  default = string "hello \"world\"\\"
+  typeName = token "string"
+/World/Scalars.s_empty Attribute
+  default = string ""
+  typeName = token "string"
+/World/Scalars.t Attribute
+  default = token "tok"
+  typeName = token "token"
+/World/Scalars.u Attribute
+  default = 4000000000
+  typeName = token "uint"
+/World/Scalars.u64_big Attribute
+  default = 1099511627779
+  typeName = token "uint64"
+/World/Scalars.u64_small Attribute
+  default = 17
+  typeName = token "uint64"
+/World/Scalars.uc Attribute
+  default = 200
+  typeName = token "uchar"
+/World/Scalars.uniform_token Attribute
+  default = token "u"
+  typeName = token "token"
+  variability = token "uniform"
+/World/Scalars.v2d Attribute
+  default = [5.00000e-1, 1.50000e0]
+  typeName = token "double2"
+/World/Scalars.v2d_inline Attribute
+  default = [-1.00000e0, 0]
+  typeName = token "double2"
+/World/Scalars.v2f Attribute
+  default = [5.00000e-1, 1.50000e0]
+  typeName = token "float2"
+/World/Scalars.v2f_inline Attribute
+  default = [-1.00000e0, 0]
+  typeName = token "float2"
+/World/Scalars.v2h Attribute
+  default = [5.00000e-1, 1.50000e0]
+  typeName = token "half2"
+/World/Scalars.v2h_inline Attribute
+  default = [-1.00000e0, 0]
+  typeName = token "half2"
+/World/Scalars.v2i Attribute
+  default = [3.00000e0, 1.00300e3]
+  typeName = token "int2"
+/World/Scalars.v2i_inline Attribute
+  default = [-1.00000e0, 0]
+  typeName = token "int2"
+/World/Scalars.v3d Attribute
+  default = [5.00000e-1, 1.50000e0, 2.50000e0]
+  typeName = token "double3"
+/World/Scalars.v3d_inline Attribute
+  default = [-1.00000e0, 0, 1.00000e0]
+  typeName = token "double3"
+/World/Scalars.v3f Attribute
+  default = [5.00000e-1, 1.50000e0, 2.50000e0]
+  typeName = token "float3"
+/World/Scalars.v3f_inline Attribute
+  default = [-1.00000e0, 0, 1.00000e0]
+  typeName = token "float3"
+/World/Scalars.v3h Attribute
+  default = [5.00000e-1, 1.50000e0, 2.50000e0]
+  typeName = token "half3"
+/World/Scalars.v3h_inline Attribute
+  default = [-1.00000e0, 0, 1.00000e0]
+  typeName = token "half3"
+/World/Scalars.v3i Attribute
+  default = [3.00000e0, 1.00300e3, 2.00300e3]
+  typeName = token "int3"
+/World/Scalars.v3i_inline Attribute
+  default = [-1.00000e0, 0, 1.00000e0]
+  typeName = token "int3"
+/World/Scalars.v4d Attribute
+  default = [5.00000e-1, 1.50000e0, 2.50000e0, 3.50000e0]
+  typeName = token "double4"
+/World/Scalars.v4d_inline Attribute
+  default = [-1.00000e0, 0, 1.00000e0, 2.00000e0]
+  typeName = token "double4"
+/World/Scalars.v4f Attribute
+  default = [5.00000e-1, 1.50000e0, 2.50000e0, 3.50000e0]
+  typeName = token "float4"
+/World/Scalars.v4f_inline Attribute
+  default = [-1.00000e0, 0, 1.00000e0, 2.00000e0]
+  typeName = token "float4"
+/World/Scalars.v4h Attribute
+  default = [5.00000e-1, 1.50000e0, 2.50000e0, 3.50000e0]
+  typeName = token "half4"
+/World/Scalars.v4h_inline Attribute
+  default = [-1.00000e0, 0, 1.00000e0, 2.00000e0]
+  typeName = token "half4"
+/World/Scalars.v4i Attribute
+  default = [3.00000e0, 1.00300e3, 2.00300e3, 3.00300e3]
+  typeName = token "int4"
+/World/Scalars.v4i_inline Attribute
+  default = [-1.00000e0, 0, 1.00000e0, 2.00000e0]
+  typeName = token "int4"
+/World/Variants Prim
+  clipSets = listop(explicit ["default"])
+  specifier = Def
+  typeName = token "Xform"
+  variantSelection = ["lod"="low", "shape"="ball"]
+  variantSetNames = listop(appended ["lod"])
+/World/Variants{lod=high} Variant
+/World/Variants{lod=high}.radius Attribute
+  default = 5.00000e-1
+  typeName = token "float"
+/World/Variants{lod=high}Geom_high Prim
+  specifier = Def
+  typeName = token "Mesh"
+/World/Variants{lod=high}Geom_high.size Attribute
+  default = 1.00000e0
+  typeName = token "double"
+/World/Variants{lod=high}Geom_high{color=red} Variant
+/World/Variants{lod=high}Geom_high{color=red}Red Prim
+/World/Variants{lod=high}Geom_high{color=} VariantSet
+/World/Variants{lod=low} Variant
+/World/Variants{lod=low}.radius Attribute
+  default = 5.00000e-1
+  typeName = token "float"
+/World/Variants{lod=low}Geom_low Prim
+  specifier = Def
+  typeName = token "Mesh"
+/World/Variants{lod=low}Geom_low.size Attribute
+  default = 1.00000e0
+  typeName = token "double"
+/World/Variants{lod=low}Geom_low{color=red} Variant
+/World/Variants{lod=low}Geom_low{color=red}Red Prim
+/World/Variants{lod=low}Geom_low{color=} VariantSet
+/World/Variants{lod=} VariantSet
+/World/Variants{shape=ball} Variant
+/World/Variants{shape=ball}.radius Attribute
+  default = 5.00000e-1
+  typeName = token "float"
+/World/Variants{shape=ball}Geom_ball Prim
+  specifier = Def
+  typeName = token "Mesh"
+/World/Variants{shape=ball}Geom_ball.size Attribute
+  default = 1.00000e0
+  typeName = token "double"
+/World/Variants{shape=ball}Geom_ball{color=red} Variant
+/World/Variants{shape=ball}Geom_ball{color=red}Red Prim
+/World/Variants{shape=ball}Geom_ball{color=} VariantSet
+/World/Variants{shape=box} Variant
+/World/Variants{shape=box}.radius Attribute
+  default = 5.00000e-1
+  typeName = token "float"
+/World/Variants{shape=box}Geom_box Prim
+  specifier = Def
+  typeName = token "Mesh"
+/World/Variants{shape=box}Geom_box.size Attribute
+  default = 2.00000e0
+  typeName = token "double"
+/World/Variants{shape=box}Geom_box{color=red} Variant
+/World/Variants{shape=box}Geom_box{color=red}Red Prim
+/World/Variants{shape=box}Geom_box{color=} VariantSet
+/World/Variants{shape=} VariantSet
+/_class_Thing Prim
+  apiSchemas = listop(explicit [])
+  specifier = Class

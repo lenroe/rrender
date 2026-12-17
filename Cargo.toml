@@ -1,0 +1,28 @@
+[workspace]
+resolver = "3"
+members = ["crates/rrender-model", "crates/rrender", "crates/rrender-industrial", "crates/rrender-scenes", "crates/rrender-viewer"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+rrender-model = { path = "crates/rrender-model", default-features = false }
+rrender = { path = "crates/rrender" }
+rrender-industrial = { path = "crates/rrender-industrial" }
+rrender-scenes = { path = "crates/rrender-scenes" }
+wgpu = "30"
+glam = { version = "0.34", features = ["bytemuck"] }
+bytemuck = { version = "1", features = ["derive"] }
+pollster = "1"
+eframe = { version = "0.37", default-features = false, features = ["default_fonts", "wgpu", "wayland", "x11"] }
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.release]
+incremental = true

@@ -1,0 +1,17 @@
+[alias]
+viewer = "run --release -p rrender-viewer --features oidn --"
+render = "run --release -p rrender-scenes --features oidn --bin render --"
+bop = "run --release -p rrender-scenes --features oidn,physics --bin bop --"
+bop-models = "run --release -p rrender-scenes --bin bop_models --"
+bop-stats = "run --release -p rrender-scenes --bin bop_stats --"
+gallery = "run --release -p rrender-scenes --features oidn,physics --bin gallery --"
+sheet = "run --release -p rrender-scenes --features oidn,physics --bin sheet --"
+part-check = "run --release -p rrender-scenes --features oidn,physics --bin part_check --"
+catalog = "run --release -p rrender-scenes --features oidn --bin catalog --"
+hero = "run --release -p rrender-scenes --features oidn --bin hero --"
+usd = "run --release -p rrender-scenes --features oidn --bin usd --"
+objaverse-check = "run --release -p rrender-scenes --features oidn,physics --bin objaverse_check --"
+test-all = "test --release -p rrender-model -p rrender -p rrender-industrial -p rrender-scenes -p rrender-viewer --features rrender/oidn,rrender-scenes/physics"
+
+[env]
+OIDN_DIR = { value = "third_party/oidn", relative = true, force = false }

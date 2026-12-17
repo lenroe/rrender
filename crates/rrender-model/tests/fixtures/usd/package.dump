@@ -1,0 +1,9 @@
+/ PseudoRoot
+  defaultPrim = token "Box"
+/Box Prim
+  references = listop(prepended [@parts/part.usda@</Part> (0, 1.00000e0)])
+  specifier = Def
+  typeName = token "Cube"
+/Box.size Attribute
+  default = 2.00000e0
+  typeName = token "double"

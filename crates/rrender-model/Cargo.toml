@@ -1,0 +1,34 @@
+[package]
+name = "rrender-model"
+description = "Models for rrender: meshes, materials, textures, articulation, collision hulls and symmetries, with glTF, OBJ and USD import"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+default = ["gltf", "obj", "usd"]
+gltf = ["dep:gltf"]
+obj = ["dep:tobj"]
+usd = []
+
+[dependencies]
+glam.workspace = true
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+gltf = { version = "1.4", optional = true, features = ["KHR_materials_transmission", "KHR_materials_ior", "KHR_materials_volume", "KHR_materials_emissive_strength", "KHR_materials_pbrSpecularGlossiness", "KHR_lights_punctual", "KHR_texture_transform", "extensions"] }
+tobj = { version = "4", default-features = false, optional = true }
+
+[[example]]
+name = "usd_info"
+required-features = ["usd"]
+
+[[example]]
+name = "usd_dump"
+required-features = ["usd"]
+
+[[test]]
+name = "usd_scene"
+required-features = ["usd"]
+
+[[test]]
+name = "usd_crate"
+required-features = ["usd"]
